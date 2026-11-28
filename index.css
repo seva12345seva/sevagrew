@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #3d424a;
+  overflow: hidden;
+}
+
+.sidebar {
+  float: left;
+  width: 45px;
+  height: 100vh;
+  background: #2c2f36;
+}
+
+.main {
+  float: left;
+  width: calc(100% - 45px);
+  padding-right: 16px;
+}
+
+.header {
+  height: 42px;
+  background: #29a8e0;
+}
+
+.line {
+  border: 0;
+  height: 2px;
+  background: #5a606a;
+  margin: 14px 0;
+}
+
+.row {
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.box, .col {
+  float: left;
+  margin-right: 16px;
+  background: #2c2f36;
+}
+
+.last {
+  margin-right: 0;
+}
+
+.top {
+  width: calc((100% - 48px) / 4);
+  height: 120px;
+}
+
+.big {
+  width: calc((100% - 32px) * 0.44);
+  height: 320px;
+}
+
+.mid {
+  width: calc((100% - 32px) * 0.24);
+  height: 320px;
+}
+
+.col {
+  width: calc((100% - 32px) * 0.32);
+  background: none;
+}
+
+.small {
+  float: none;
+  width: 100%;
+  height: 152px;
+  margin-right: 0;
+  margin-bottom: 16px;
+}
+
+.small:last-child {
+  margin-bottom: 0;
+}
+
+.foot-l {
+  width: calc((100% - 16px) * 0.44);
+  height: 110px;
+  background: #29a8e0;
+}
+
+.foot-r {
+  width: calc((100% - 16px) * 0.56);
+  height: 110px;
+  background: #29a8e0;
+}
